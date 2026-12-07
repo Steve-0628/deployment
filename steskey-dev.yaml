@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: steskey
-          image: ghcr.io/steve-0628/misskey:latest@sha256:f8c16e09cf6f2125834559b231eb54cb25491c07755955391adafc44fe726889
+          image: ghcr.io/steve-0628/misskey:latest@sha256:08bde46500a7f5d62eff36b599a21d284b84021bc3a6ac81df75b9a29271a8dc
           ports:
             - containerPort: 3000
           resources:
