@@ -50,7 +50,7 @@ spec:
         fsGroup: 999
       containers:
         - name: steskey-postgres
-          image: postgres:18.3-alpine
+          image: postgres:19.0-alpine
           ports:
             - containerPort: 5432
           resources:
